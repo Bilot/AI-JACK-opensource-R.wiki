@@ -16,4 +16,10 @@ When setting up **AI-jack**, three configuration files are automatically generat
 
 ## *Technical parameters*
 - `write_to_log`: a boolean inicating whether logs should be written to file or printed to consol?  
-- 
+- `log_path`: path to logs  
+- `num_cores`: number of CPU cores used
+- `seed`: random seed  
+- `min_mem_size`: minimum memory allocation to H2O-cluster
+- `max_mem_size`: maximum memory allocation to H2O-cluster
+
+## *File connection parameters*
