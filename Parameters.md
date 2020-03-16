@@ -3,6 +3,7 @@ When setting up **AI-jack**, three configuration files are automatically generat
 
 # Model config
 ## *Main parameters*
+### Input/Output:
 - `project_path`: file path to the project folder  
 - `use_db`: should data-base connection be used?  
 - `label`: name of the label (target) column in the data  
@@ -14,7 +15,7 @@ When setting up **AI-jack**, three configuration files are automatically generat
 - `result_path`: path to modeling output  
 - `append_predicts`: a boolean indicating whether predictions for validation data should be appended or overwritten to the result table?  
 
-## *Technical parameters*
+### Technical parameters
 - `write_to_log`: a boolean inicating whether logs should be written to file or printed to consol?  
 - `log_path`: path to logs  
 - `num_cores`: number of CPU cores used
@@ -23,3 +24,30 @@ When setting up **AI-jack**, three configuration files are automatically generat
 - `max_mem_size`: maximum memory allocation to H2O-cluster
 
 ## *File connection parameters*
+### Files
+- `data_path`: path to modeling data file (automatically set)  
+- `type_path`: path to data types file (automatically set)  
+- `file_sep`: column separator  
+- `file_dec`: decimal character  
+- `file_fread`: a boolean indicating whether `fread` from package `data.table` should be used for file reading?  
+- `file_fwrite`: a boolean indicating whether `fread` from package `data.table` should be used for file writing?  
+
+### Variable types  
+- `file_path`: automatically set  
+- `name_column`: name of the name column in the file  
+- `type_column`: name of the type column in the file  
+- `types_from_database`: automatically set  
+
+## *ODBC connection parameters*
+- `server_r`: data source server name  
+- `database_r`: data source database name  
+- `table_r`: Source table/view name  
+- `user_r`: Source user name  
+- `user_pw_r`: Source user password  
+- `server_m`: Result server name (models)  
+- `database_m`: Result database name (models)  
+- `server_p`: Result server name (predictions)  
+- `database_p`: Result database name (predictions)  
+- `server_v`: Result server name (validation)  
+- `database_v`: Result database name (validation)  
+- `con_string`: database connection string  
