@@ -51,6 +51,7 @@ When setting up **AI-jack**, three configuration files are automatically generat
 - `server_v`: Result server name (validation)  
 - `database_v`: Result database name (validation)  
 - `con_string`: database connection string  
+- `query_r`: SQL query for extracting the data from DB  
 
 ### Result table names
 - `exec`: name of the excution info table in DB
@@ -63,5 +64,19 @@ When setting up **AI-jack**, three configuration files are automatically generat
 - `imp`: name of the feature importance table in DB
 - `val`: name of the predictions for validatrion data table in DB
 
-###
-- `query_r`: SQL query for extracting the data from DB
+## *Data transformation parameters*
+### `trans_entropy`
+- `jitter_factor`: amount of random variation added to ease splitting by MDLP  
+- `skip_na`: a boolean indicating whether NA's should be skipped or not  
+
+### `stat_correlation`
+- `filter_type`: how to handle missing values? (default = "pairwise.complete.obs")  
+
+### `trans_classifyNa`
+- `limit`: minimum number of NA's to trigger classification  
+
+### `split_data`
+- `prop_train`: what proportion to assign to training (if not pre-defined)  
+- `prop_test`: what proportion to assign to testing; should be less than `1 - prop_train` (if not pre-defined) 
+
+## *Modelling parameters* 
