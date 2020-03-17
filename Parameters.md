@@ -38,7 +38,27 @@ When setting up **AI-jack**, three configuration files are automatically generat
 - `type_column`: name of the type column in the file  
 - `types_from_database`: automatically set  
 
+## *CSV connection parameters*
+### Data read
+- `file_path`: automatically set  
+- `file_sep`: automatically set  
+- `file_na`: NA-coding in source file  
+- `file_fread`: automatically set  
+- `file_dec`: automatically set  
+### Result output
+- `prefix`: path prefix  (automatically set)
+- `exec`: file name for excution info  
+- `coef`: file name for regression coefficients  
+- `acc`: file name for model performance  
+- `cols`: file name for data columns  
+- `metad`: file name for metadata  
+- `war`: file name for errors/warnings  
+- `model`: file name for models  
+- `imp`: file name for feature importance  
+- `val`: file name foe predictions for validatrion data  
+
 ## *ODBC connection parameters*
+### SQL server 
 - `server_r`: data source server name  
 - `database_r`: data source database name  
 - `table_r`: Source table/view name  
@@ -80,3 +100,29 @@ When setting up **AI-jack**, three configuration files are automatically generat
 - `prop_test`: what proportion to assign to testing; should be less than `1 - prop_train` (if not pre-defined) 
 
 ## *Modelling parameters* 
+- `label`: label column, automatically set  
+- `discretize`: a boolean indicating whether the data should be discretised  
+- `cols_not_included`: list of columns not used in modelling. By default, these are set to `label`, `id`, and `traon_test_val`  
+- `train_models`: list of models to be trained. Allowed options: `"glm"`,`"randomForest"`, `"decisionTree"`, `"deeplearning"`, `"automl"`, `"gbm"`, and `"xgboost"`  
+- `acc_metric_reg`: performance metric used for regression  
+- `acc_metric_class`: performance metric used for classification  
+- `probth`: cut-off value for classifying probabilities  
+- `random_seed`: random seed value  
+
+### General Model Training Parameters
+- `stopping_metric`: automatically set  
+- `stopping_rounds`: how many iterations of no improvement before early stopping is invoked  
+- `stopping_tolerance`: how much improvement is allowed to not invoke early stopping  
+- `strategy`: parameter search strategy  
+- `random_seed`: automatically set  
+- `score_tree_interval`: Score the model after every so many trees. Disabled if set to 0  
+
+### Model Optimization Parameters
+#### GLM model
+- `alpha`: distribution of regularization between the L1 (Lasso) and L2 (Ridge) penalties. A value of 1 for alpha represents Lasso regression, a value of 0 produces Ridge regression, and anything in between specifies the amount of mixing between the two  
+- `lambda_min_ratio`: minimum lambda used in lambda search, specified as a ratio of lambda_max (the smallest lambda that drives all coefficients to zero)
+- `nfold`: number of folds for K-fold cross-validation  
+- `family`: error distribution family. If label is categorical, set to `"binomial"`, otherwise set to  `"gaussian"`  
+
+#### Other models
+Please refer to H2O documentation.
