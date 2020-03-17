@@ -62,3 +62,6 @@ When setting up **AI-jack**, three configuration files are automatically generat
 - `model`: name of the models table in DB
 - `imp`: name of the feature importance table in DB
 - `val`: name of the predictions for validatrion data table in DB
+
+###
+- `query_r`: SQL query for extracting the data from DB
