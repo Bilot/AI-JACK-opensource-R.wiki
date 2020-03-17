@@ -125,4 +125,4 @@ When setting up **AI-jack**, three configuration files are automatically generat
 - `family`: error distribution family. If label is categorical, set to `"binomial"`, otherwise set to  `"gaussian"`  
 
 #### Other models
-Please refer to H2O documentation.
+Please refer to [H2O documentation](http://docs.h2o.ai/h2o-tutorials/latest-stable/index.html).
