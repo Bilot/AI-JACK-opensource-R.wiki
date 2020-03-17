@@ -51,3 +51,14 @@ When setting up **AI-jack**, three configuration files are automatically generat
 - `server_v`: Result server name (validation)  
 - `database_v`: Result database name (validation)  
 - `con_string`: database connection string  
+
+### Result table names
+- `exec`: name of the excution info table in DB
+- `coef`: name of the regression coefficients table in DB
+- `acc`: name of the model performance table in DB
+- `cols`: name of the data columns table in DB
+- `metad`: name of the metadata table in DB
+- `war`: name of the errors/warnings table in DB
+- `model`: name of the models table in DB
+- `imp`: name of the feature importance table in DB
+- `val`: name of the predictions for validatrion data table in DB
