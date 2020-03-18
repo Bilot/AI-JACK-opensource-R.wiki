@@ -1,1 +1,10 @@
-Welcome to the AI-jack wiki. Here you can find usefull information of how the package works.
+Welcome to the AI-jack wiki. Here you can find useful information of how the package works.
+
+If you would like to:
+* report a bug / issue,
+* suggest enhancements,
+* add modules, functions, fix bugs or make any other improvements yourself,
+
+have a look at [our contribution guidelines](CONTRIBUTING.md) first.
+
+In case of any questions, don't hesitate to contact us at jedrzej.furmann@bilot.pl.
