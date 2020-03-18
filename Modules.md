@@ -63,9 +63,7 @@ Currently, the following supervised modelling methods are available:
 In addition, deep learning is also possible to run in unsupervised form, by using it in <code>autoencoder</code> form.
 </p>
 
-<p style='text-align: justify;'>
-The <code>create_models()</code> function handles hyperparameter optimisation (training with <code>train</code>-split and validating with <code>test</code>-split) as well as re-fitting the best model (on both the <code>train</code>- and <code>test</code>-split, except for deep learning).
-</p>
+**`create_models`** function handles hyperparameter optimisation (training with <code>train</code>-split and validating with <code>test</code>-split) as well as re-fitting the best model (on both the <code>train</code>- and <code>test</code>-split, except for deep learning).
 
 # Application
 <p style='text-align: justify;'>
