@@ -7,4 +7,4 @@ If you would like to:
 
 have a look at [our contribution guidelines](CONTRIBUTING.md) first.
 
-In case of any questions, don't hesitate to contact us at jedrzej.furmann@bilot.pl.
+In case of any questions, don't hesitate to contact us at github@bilot.fi.
