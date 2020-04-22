@@ -7,4 +7,4 @@ If you would like to:
 
 have a look at [our contribution guidelines](https://github.com/Bilot/AI-JACK-opensource-R/blob/master/CONTRIBUTING.md) first.
 
-In case of any questions, don't hesitate to contact us at github@bilot.fi.
+In case of any questions, don't hesitate to contact us at ai.jack@bilot.fi.
