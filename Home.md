@@ -5,6 +5,6 @@ If you would like to:
 * suggest enhancements,
 * add modules, functions, fix bugs or make any other improvements yourself,
 
-have a look at [our contribution guidelines](CONTRIBUTING.md) first.
+have a look at [our contribution guidelines](https://github.com/Bilot/AI-JACK-opensource-R/blob/master/CONTRIBUTING.md) first.
 
 In case of any questions, don't hesitate to contact us at github@bilot.fi.
